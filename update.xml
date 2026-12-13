@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
-    <version>2.0.2.0</version>    
-    <url>https://github.com/knightcomic/KnightComic-Releases/releases/download/v.2.0.2/KnightComic.v2.0.2.zip</url>   
+    <version>2.0.3.0</version>    
+    <url>https://github.com/knightcomic/KnightComic-Releases/releases/download/v.2.0.3/KnightComic.v2.0.3.zip</url>   
     <changelog>https://raw.githubusercontent.com/knightcomic/KnightComic-Releases/refs/heads/main/changelog.md</changelog>   
-    <checksum algorithm="SHA256">76cfb241b51e031776dd5659866a2ada8cbcbe35a19dc077300b25e5cc97a730</checksum>
+    <checksum algorithm="SHA256">db55e5018edf9d80f2b1e957bd2a04e68903339160d82c98345a94116e135edd</checksum>
 	<mandatory mode="1">false</mandatory>
 </item>
