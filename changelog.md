@@ -1,19 +1,9 @@
-### Phiên bản 2.0.2 có gì mới:
-- Add Hentaidad
-- Add Tuthienbao
-- Add Readcomicsonline
-- Add NhaDuong
-- Fix DuaLeoTruyen
-- Fix Vitaminkoo
+### Phiên bản 2.0.3 có gì mới:
+- Add AsuraScans
+- Add Waka
 - Fix MoeTruyen
-- Fix Batcave
-- Fix Truyentranhbl
-- Fix Cucbongunu
-- Fix Hentaicube
-- Fix 2tencb
-- Fix Twmanga
-- Fix Baozimh
-- Fix DamCoNuong
-- Fix DaoMeoDen
-- Removed : Gantzvn
-- Improved : Performance
+- Fix Tusachxinhxinh
+- Fix Meosss
+- Fix DuaLeoTruyen
+- Fix Yurigarden
+- Fix Yurinekoz
